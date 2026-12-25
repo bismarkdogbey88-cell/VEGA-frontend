@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VEGA | NEXTECH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>VEGA</h1>
+    <p id="status">Checking system…</p>
+  </header>
+  <main id="chat" aria-live="polite"></main>
+  <nav>
+    <button data-cmd="Give me my system status">System status</button>
+    <button data-cmd="Read my notes">My notes</button>
+    <button data-cmd="Explain what is on my screen">Read screen</button>
+  </nav>
+  <form id="form">
+    <input id="input" placeholder="Ask VEGA…" autocomplete="off">
+    <button>Send</button>
+  </form>
+  <footer>Created by Bismark Dogbey · NEXTECH</footer>
+  <script src="app.js"></script>
+</body>
+</html>
